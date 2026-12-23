@@ -67,6 +67,8 @@ window.ITINERAIRES_ARTICLES = [
       "- Découvrir les territoires\n- Explorer les sciences\n- Comprendre les technologies",
       "Le monde mérite quelques détours !"
     ],
-    "cover": "images/bienvenue-sur-itineraires-42-1798044947749.jpg"
+    "cover": "images/bienvenue-sur-itineraires-42-1798044947749.jpg",
+    "coverCaption": "Dernières lueurs du jour au milieu des noisetiers, 22 décembre 2026.",
+    "coverCredit": "Rémi Faubladier — Itinéraires 42 · Retouche IA"
   }
 ];
