@@ -50,5 +50,23 @@ window.ITINERAIRES_ARTICLES = [
       "Sécurité, réglementation, environnement : le retrait des bouchons de bouteilles à l’entrée des stades soulève plusieurs questions.",
       "Une enquête à mener sans présumer de ses conclusions."
     ]
+  },
+  {
+    "slug": "bienvenue-sur-itineraires-42",
+    "cat": "sciences",
+    "title": "Bienvenue sur Itinéraires 42",
+    "desc": "Le début d'une nouvelle aventure éditoriale.",
+    "date": "2026-12-23",
+    "tag": "2026-12-23",
+    "type": 1,
+    "status": "published",
+    "body": [
+      "## Une nouvelle aventure",
+      "Itinéraires 42 est né d'une envie : explorer, comprendre et partager.",
+      "**La curiosité pour boussole.**",
+      "- Découvrir les territoires\n- Explorer les sciences\n- Comprendre les technologies",
+      "Le monde mérite quelques détours !"
+    ],
+    "cover": "images/bienvenue-sur-itineraires-42-1798044947749.jpg"
   }
 ];
