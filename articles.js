@@ -1,18 +1,5 @@
 window.ITINERAIRES_ARTICLES = [
   {
-    "slug": "carnet-sud-ouest",
-    "cat": "territoires",
-    "title": "De l’Atlantique aux terres du Sud-Ouest",
-    "desc": "Quelques jours de décembre, entre littoral basque, villages et chasses aux trésors.",
-    "tag": "Carnet de route · Décembre 2026",
-    "type": 0,
-    "status": "draft",
-    "body": [
-      "De Bayonne à Biarritz, puis de Dax aux villages du Lot-et-Garonne et aux paysages du Bergeracois, ce voyage invite à découvrir le Sud-Ouest autrement.",
-      "Tèrra Aventura devient un fil conducteur : observer les détails, comprendre le patrimoine et prendre le temps de faire quelques détours. Le récit détaillé et les photographies seront ajoutés prochainement."
-    ]
-  },
-  {
     "slug": "promesses-presidentielles",
     "cat": "sciences",
     "title": "Les présidents tiennent-ils leurs promesses ?",
@@ -70,5 +57,56 @@ window.ITINERAIRES_ARTICLES = [
     "cover": "images/bienvenue-sur-itineraires-42-1798044947749.jpg",
     "coverCaption": "Dernières lueurs du jour au milieu des noisetiers, 22 décembre 2026.",
     "coverCredit": "Rémi Faubladier — Itinéraires 42 · Retouche IA"
+  },
+  {
+    "slug": "carnet-sud-ouest",
+    "cat": "territoires",
+    "title": "Escapades de Noël : de l’Atlantique aux terres du Sud-Ouest",
+    "desc": "Du littoral basque aux villages du Lot-et-Garonne et aux paysages du Périgord, quelques jours d'évasion hivernale au rythme des découvertes et des parcours Tèrra Aventura.",
+    "tag": "2026-12-23",
+    "type": 0,
+    "status": "published",
+    "body": [
+      "## Quelques jours pour prendre les chemins de traverse",
+      "À quelques jours de Noël, direction les routes du Sud-Ouest pour une escapade mêlant patrimoine, nature et découvertes insolites.",
+      "## Première étape : le Pays basque",
+      "Bayonne, Anglet, Biarritz : mon traditionnel triptyque du dernier week-end avant Noël.",
+      "## Direction les Landes",
+      "La météo m'incite à modifier mon programme. Saint-Jean-de-Luz attendra une prochaine escapade. Direction Dax et son parcours Tèrra Aventura « Le retour du légionnaire ! ».",
+      "## Au cœur du Lot-et-Garonne",
+      "Des villages, des paysages de campagne et des chemins à explorer, loin de l'agitation des grandes villes.",
+      "## Dernière étape : le Périgord",
+      "À Monbazillac, une nouvelle chasse au trésor avec le parcours « L'or du Périgord ? J'adore ! ».",
+      "## Le plaisir du détour",
+      "Ces quelques jours rappellent qu'il n'est pas nécessaire de partir très loin pour découvrir de nouvelles choses.",
+      "**La curiosité pour boussole.**"
+    ],
+    "stops": [
+      {
+        "name": "Bayonne",
+        "lat": 43.4929,
+        "lon": -1.4748,
+        "kind": "Visite",
+        "note": "Centre historique"
+      },
+      {
+        "name": "Biarritz",
+        "lat": 43.4832,
+        "lon": -1.5586,
+        "kind": "Visite",
+        "note": "Littoral basque"
+      },
+      {
+        "name": "Dax",
+        "lat": 43.71,
+        "lon": -1.05,
+        "kind": "Tèrra Aventura",
+        "note": "Le retour du légionnaire !"
+      }
+    ],
+    "date": "2026-12-23",
+    "coverCaption": "Le château de Monbazillac sous un ciel d'hiver, 23 décembre 2026.",
+    "coverCredit": "Rémi Faubladier — Itinéraires 42",
+    "cover": "images/carnet-sud-ouest-1798046309439.jpg"
   }
 ];
